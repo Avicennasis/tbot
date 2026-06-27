@@ -82,7 +82,7 @@ func (a *Auth) CreateUser(username, userType string) (string, error) {
 	return p, nil
 }
 
-// Authenticate attempts to authenticate the specified using their username
+// Authenticate attempts to authenticate the specified user using their username
 // and password. To make things harder for malicious users, there is no
 // distinguishing between invalid usernames and invalid passwords.
 func (a *Auth) Authenticate(username, password string) (*User, error) {
